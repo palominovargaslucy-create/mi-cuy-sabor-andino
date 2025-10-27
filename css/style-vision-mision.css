@@ -1,0 +1,241 @@
+/* =========================
+   Estilos exclusivos de Visión y Misión
+   ========================= */
+
+/* Reset básico para la página */
+body.vision-page {
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Título principal ===== */
+.titulo-fondo {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #e6f9e6, #d0f0d0);
+  color: #2c3e50;
+}
+
+.titulo-fondo h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.titulo-fondo p {
+  font-size: 1.2rem;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ===== Sección Misión ===== */
+.mision-vision {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 60px 20px;
+  gap: 40px;
+  background: #ffffff;
+}
+
+.mision {
+  flex: 1 1 45%;
+}
+
+.mision h2 {
+  color: #27ae60;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.mision p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.mision ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mision ul li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 10px;
+  font-size: 0.98rem;
+  color: #555;
+}
+
+.mision ul li::before {
+  content: "?";
+  position: absolute;
+  left: 0;
+  color: #27ae60;
+}
+
+/* Mensaje del equipo */
+.mensaje-equipo {
+  flex: 1 1 45%;
+  background: #f9f9f9;
+  border-left: 5px solid #27ae60;
+  padding: 20px;
+  font-style: italic;
+  color: #555;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mensaje-equipo .equipo {
+  text-align: right;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+/* Contenedor flex para visión y visión 2030 */
+.vision-mision-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  background: #f5f5f5;
+}
+
+/* Nuestra Visión: cuadro con esquinas derechas curvas */
+.vision-cuadro {
+  background: #e9f8ef;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  padding: 25px 20px;
+  max-width: 500px;
+  flex: 1 1 400px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  color: #333;
+}
+
+.vision-cuadro h2 {
+  color: #27ae60;
+  margin-bottom: 15px;
+}
+
+/* Visión 2030: tarjeta al lado derecho */
+.vision-2030 {
+  background: #ffffff;
+  padding: 25px 20px;
+  flex: 1 1 300px;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  align-self: flex-start; /* se alinea con la parte superior del cuadro */
+}
+
+.vision-2030 h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* Responsive: apilar en móviles */
+@media (max-width: 900px) {
+  .vision-mision-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .vision-2030, .vision-cuadro {
+    max-width: 100%;
+  }
+}
+
+
+
+
+/* ===== Estadísticas ===== */
+.estadisticas {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  background: #27ae60;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.estadisticas .stat {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.estadisticas span {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+/* ===== Valores ===== */
+.valores {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.valores h2 {
+  margin-bottom: 35px;
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.valores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.valores-grid div {
+  background: #DCEDC8;
+  padding: 25px 20px;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.valores-grid div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.valores-grid strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #27ae60;
+  font-size: 1.1rem;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #27ae60;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1000px) {
+  .mision-vision { flex-direction: column; gap: 30px; }
+  .mision, .mensaje-equipo { flex: 1 1 100%; }
+}
+
+@media (max-width: 600px) {
+  .titulo-fondo h1 { font-size: 2rem; }
+  .titulo-fondo p { font-size: 1rem; }
+  .vision h2 { font-size: 1.6rem; }
+  .vision-box h3 { font-size: 1.3rem; }
+}
+

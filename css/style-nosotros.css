@@ -1,0 +1,87 @@
+.nosotros-page {
+  background-color: #fffaf3;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+}
+
+.intro-nosotros {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.intro-nosotros h1 {
+  color: #5a3e1b;
+  font-size: 2.5em;
+}
+
+.intro-nosotros p {
+  max-width: 800px;
+  margin: 20px auto;
+  font-size: 1.1em;
+}
+
+.equipo {
+  padding: 50px 20px;
+  background: #f5f0e8;
+  text-align: center;
+}
+
+.equipo h2 {
+  color: #4a3211;
+  margin-bottom: 40px;
+}
+
+.equipo-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.miembro {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 250px;
+}
+
+.miembro img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.miembro h3 {
+  margin-top: 15px;
+  color: #6a441a;
+}
+
+.miembro p {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+.miembro p.mostrar {
+  max-height: 200px; /* puedes ajustar según el texto */
+  opacity: 1;
+  margin-top: 10px;
+}
+
+.miembro h4 {
+  cursor: pointer;
+  background-color: #f0e6d2;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.miembro h4:hover {
+  background-color: #e0d1b3;
+}
+
+
+
+
+

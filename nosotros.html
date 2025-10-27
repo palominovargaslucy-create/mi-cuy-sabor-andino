@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros - Mi Cuy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style-nosotros.css">
+</head>
+
+<header class="header">
+  <div class="logo">
+    <img src="logo/logo cuy.jpg" alt="Logo de Mi Cuy - Mi Emprendimiento">
+  </div>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+
+      <!-- NOSOTROS con submenú oculto -->
+      <li class="submenu">
+        <a href="nosotros.html" class="active">Nosotros</a>
+        <ul class="submenu-items">
+          <li><a href="vision-mision.html">Visión y Misión</a></li>
+        </ul>
+      </li>
+
+      <li><a href="producto.html">Producto</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="proyecto.html">Nuestro Proyecto</a></li>
+      <li><a href="pf.html">Preguntas Frecuentes</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <main class="nosotros-container">
+    <section class="intro-nosotros">
+  <h1>Sobre Nosotros</h1>
+  <p>
+    Somos una empresa peruana dedicada a la crianza, cuidado y comercialización de cuyes andinos de alta calidad. 
+    En <strong>Mi Cuy Sabor Andino</strong> trabajamos con compromiso, responsabilidad y respeto hacia el medio ambiente, 
+    combinando la tradición ancestral con técnicas modernas para garantizar productos saludables y sostenibles. 
+    Nuestro propósito es contribuir al desarrollo local mediante una producción ética y consciente que promueva 
+    el bienestar animal y la seguridad alimentaria.
+  </p>
+</section>
+
+    <section class="equipo"> 
+  <h2>Nuestro Equipo</h2>
+  <div class="equipo-grid">
+    <div class="miembro">
+  <img src="imagenes-equipo/mayela.jpeg" alt="Fundadora de la empresa">
+  <h3>Mayela Piñan</h3>
+  <h4 class="cargo">Fundadora y Directora General</h4>
+  <p class="descripcion">
+    Supervisa todas las etapas del proceso productivo, desde la crianza hasta la venta, asegurando la calidad y el cumplimiento de los estándares de bienestar animal.
+  </p>
+
+    </div>
+    <div class="miembro">
+      <img src="imagenes-equipo/lindomera.jpeg" alt="Miembro del equipo">
+      <h3>Lindomera Salvador</h3>
+       <h4  class="cargo"> Encargada de Producción y Control Sanitario</h4>
+      <p class="descripcion">
+        Se ocupa de la alimentación, limpieza de ambientes y monitoreo constante de la salud de los cuyes para garantizar un entorno óptimo de desarrollo.</p>
+    </div>
+    <div class="miembro">
+      <img src="imagenes-equipo/lucy.jpeg" alt="Lucy Palomino Vargas">
+      <h3>Lucy Palomino Vargas</h3>
+       <h4  class="cargo">Responsable Comercial y Atención al Cliente</h4>
+      <p class="descripcion"> 
+        Gestiona la venta de cuyes, coordina pedidos y promueve la imagen de la empresa mediante una comunicación clara y profesional con los consumidores.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <p>© 2025 <strong>Mi Cuy – Sabor Andino</strong>. Todos los derechos reservados.</p>
+
+    <div class="redes-sociales">
+      <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+        <img src="iconos/Facebook.png" alt="Facebook">
+      </a>
+      <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+        <img src="iconos/instagram.png" alt="Instagram">
+      </a>
+      <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+        <img src="iconos/youtube.png" alt="YouTube">
+      </a>
+      <a href="https://wa.me/51900000000" target="_blank" aria-label="WhatsApp">
+        <img src="iconos/whatsapp.png" alt="WhatsApp">
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.miembro h4').forEach((titulo) => {
+  titulo.addEventListener('click', () => {
+    const parrafo = titulo.nextElementSibling; // el <p> que sigue al h4
+    parrafo.classList.toggle('mostrar');
+  });
+});
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>producto - Mi Cuy - Mi Emprendimiento</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style-producto.css">
+</head>
+
+<header class="header">
+    <div class="logo">
+      <img src="logo/logo cuy.jpg" alt="Logo de Mi Cuy - Mi Emprendimiento">
+    </div>
+    <nav class="nav">
+    
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="producto.html" class="active">Producto</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="proyecto.html">Nuestro Proyecto</a></li>
+      <li><a href="pf.html">Preguntas Frecuentes</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="producto-container">
+  <section class="intro-producto">
+    <h1> Nuestros Productos</h1>
+    <p>
+      Somos una empresa dedicada a la <strong>crianza y venta de cuyes</strong> de alta calidad.  
+      Aquí encontrarás ejemplares sanos y fuertes, criados con cuidado y pasión, listos para tu hogar o tu negocio.
+    </p>
+  </section>
+
+  <section class="razas-grid">
+  <!-- CUY ANDINA -->
+  <div class="raza-card">
+    <img src="imagenes-cuyes/cuy-raza-andina.jpeg" alt="Cuy Andina">
+    <h3>Cuy Andina</h3>
+    <p>De pelaje largo y sedoso. Ideal para exposición y crianza selectiva.</p>
+
+    <div class="botones-acciones">
+      <button class="btn-info" onclick="toggleInfo(this)">Información del Cuy</button>
+      <button class="btn-comprar" onclick="toggleCompra(this)">Comprar</button>
+    </div>
+
+    <div class="info-detalle">
+      <ul>
+        <li><strong>Alimentación:</strong> A base de alfalfa, maíz y concentrado natural.</li>
+        <li><strong>Cuidado:</strong> Requiere cepillado regular y espacios ventilados.</li>
+        <li><strong>Peso promedio:</strong> 1.2 a 1.5 kg.</li>
+        <li><strong>Temperamento:</strong> Tranquilo y dócil.</li>
+      </ul>
+    </div>
+
+    <div class="compra-detalle">
+    <p><strong>Precio:</strong> S/ 60.00 por unidad</p>
+    <p><strong>Cualquier forma de pago:</strong></p>
+    
+    <div class="iconos-pago">
+      <img src="iconos/formas-pago.png" alt="Formas de pago disponibles" class="icono-pago-todo">
+    </div>
+  </div>
+</div>
+
+  <!-- CUY KURI -->
+  <div class="raza-card">
+    <img src="imagenes-cuyes/cuy-raza-kuri.jpg" alt="Cuy Kuri">
+    <h3>Cuy Kuri</h3>
+    <p>Pelaje con rosetas, temperamento activo y sociable. Muy popular entre criadores.</p>
+
+    <div class="botones-acciones">
+      <button class="btn-info" onclick="toggleInfo(this)">Información del Cuy</button>
+      <button class="btn-comprar" onclick="toggleCompra(this)">Comprar</button>
+    </div>
+
+    <div class="info-detalle">
+      <ul>
+        <li><strong>Alimentación:</strong> Forraje fresco y agua limpia a diario.</li>
+        <li><strong>Cuidado:</strong> Limpieza semanal del corral y revisión veterinaria.</li>
+        <li><strong>Peso promedio:</strong> 1.1 kg.</li>
+        <li><strong>Temperamento:</strong> Activo y curioso.</li>
+      </ul>
+    </div>
+
+    <div class="compra-detalle">
+    <p><strong>Precio:</strong> S/ 60.00 por unidad</p>
+    <p><strong>Cualquier forma de pago:</strong></p>
+    
+    <div class="iconos-pago">
+      <img src="iconos/formas-pago.png" alt="Formas de pago disponibles" class="icono-pago-todo">
+    </div>
+  </div>
+</div>
+
+  <!-- CUY PERÚ -->
+  <div class="raza-card">
+    <img src="imagenes-cuyes/cuy-raza-perú.jpg" alt="Cuy Perú">
+    <h3>Cuy Perú</h3>
+    <p>Corto pelaje y crecimiento rápido, excelente para producción de carne.</p>
+
+    <div class="botones-acciones">
+      <button class="btn-info" onclick="toggleInfo(this)">Información del Cuy</button>
+      <button class="btn-comprar" onclick="toggleCompra(this)">Comprar</button>
+    </div>
+
+    <div class="info-detalle">
+      <ul>
+        <li><strong>Alimentación:</strong> A base de hierba fresca y suplementos proteicos.</li>
+        <li><strong>Cuidado:</strong> Espacio limpio y temperatura controlada.</li>
+        <li><strong>Peso promedio:</strong> 1.6 kg.</li>
+        <li><strong>Temperamento:</strong> Calmado y resistente.</li>
+      </ul>
+    </div>
+<div class="compra-detalle">
+    <p><strong>Precio:</strong> S/ 60.00 por unidad</p>
+    <p><strong>Cualquier forma de pago:</strong></p>
+    
+    <div class="iconos-pago">
+      <img src="iconos/formas-pago.png" alt="Formas de pago disponibles" class="icono-pago-todo">
+    </div>
+  </div>
+</div>
+
+  <!-- CUY INTI -->
+  <div class="raza-card">
+    <img src="imagenes-cuyes/cuy-raza-inti.jpg" alt="Cuy Inti">
+    <h3>Cuy Inti</h3>
+    <p>De pelaje dorado y brillante. Muy resistente a cambios climáticos.</p>
+
+    <div class="botones-acciones">
+      <button class="btn-info" onclick="toggleInfo(this)">Información del Cuy</button>
+      <button class="btn-comprar" onclick="toggleCompra(this)">Comprar</button>
+    </div>
+
+    <div class="info-detalle">
+      <ul>
+        <li><strong>Alimentación:</strong> Mezcla de alfalfa, avena y maíz chancado.</li>
+        <li><strong>Cuidado:</strong> Prefiere climas templados y buena ventilación.</li>
+        <li><strong>Peso promedio:</strong> 1.3 kg.</li>
+        <li><strong>Temperamento:</strong> Sociable y curioso.</li>
+      </ul>
+    </div>
+
+<div class="compra-detalle">
+    <p><strong>Precio:</strong> S/ 60.00 por unidad</p>
+    <p><strong>Cualquier forma de pago:</strong></p>
+    
+    <div class="iconos-pago">
+      <img src="iconos/formas-pago.png" alt="Formas de pago disponibles" class="icono-pago-todo">
+    </div>
+  </div>
+</div>
+  <!-- CUY CRIOLLO -->
+  <div class="raza-card">
+    <img src="imagenes-cuyes/cuy-raza-criollo.jpg" alt="Cuy Criollo">
+    <h3>Cuy Criollo</h3>
+    <p>La raza tradicional peruana. De alta rusticidad y excelente adaptabilidad.</p>
+
+    <div class="botones-acciones">
+      <button class="btn-info" onclick="toggleInfo(this)">Información del Cuy</button>
+      <button class="btn-comprar" onclick="toggleCompra(this)">Comprar</button>
+    </div>
+
+    <div class="info-detalle">
+      <ul>
+        <li><strong>Alimentación:</strong> Hierbas naturales y residuos vegetales.</li>
+        <li><strong>Cuidado:</strong> Muy resistente, requiere poco mantenimiento.</li>
+        <li><strong>Peso promedio:</strong> 1.0 a 1.3 kg.</li>
+        <li><strong>Temperamento:</strong> Ágil y activo.</li>
+      </ul>
+    </div>
+
+<div class="compra-detalle">
+    <p><strong>Precio:</strong> S/ 60.00 por unidad</p>
+    <p><strong>Cualquier forma de pago:</strong></p>
+    
+    <div class="iconos-pago">
+      <img src="iconos/formas-pago.png" alt="Formas de pago disponibles" class="icono-pago-todo">
+    </div>
+  </div>
+</div>
+  
+  <!-- CUY RAZA GUINEA --> 
+<div class="raza-card">
+  <img src="imagenes-cuyes/cuy-raza-guinea.jpg" alt="Cuy Raza Guinea">
+  <h3>Cuy Raza Guinea</h3>
+  <p>Raza fina reconocida por su carne tierna, su rápido crecimiento y su gran desarrollo al crecer..</p>
+
+  <div class="botones-acciones">
+    <button class="btn-info" onclick="toggleInfo(this)">Información del Cuy</button>
+    <button class="btn-comprar" onclick="toggleCompra(this)">Comprar</button>
+  </div>
+
+  <div class="info-detalle">
+    <ul>
+      <li><strong>Alimentación:</strong> Balanceada con alfalfa fresca, granos y suplementos naturales.</li>
+      <li><strong>Cuidado:</strong> Requiere limpieza constante y buena ventilación en el criadero.</li>
+      <li><strong>Peso promedio:</strong> 1.8 kg.</li>
+      <li><strong>Temperamento:</strong> Tranquilo, sociable y dócil.</li>
+    </ul>
+  </div>
+
+   <div class="compra-detalle">
+    <p><strong>Precio:</strong> S/ 60.00 por unidad</p>
+    <p><strong>Cualquier forma de pago:</strong></p>
+    
+    <div class="iconos-pago">
+      <img src="iconos/formas-pago.png" alt="Formas de pago disponibles" class="icono-pago-todo">
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+</section>
+
+<!-- Script -->
+<script>
+  function toggleInfo(btn) {
+    const card = btn.closest('.raza-card');
+    const info = card.querySelector('.info-detalle');
+    info.classList.toggle('visible');
+    card.querySelector('.compra-detalle').classList.remove('visible');
+  }
+
+  function toggleCompra(btn) {
+    const card = btn.closest('.raza-card');
+    const compra = card.querySelector('.compra-detalle');
+    compra.classList.toggle('visible');
+    card.querySelector('.info-detalle').classList.remove('visible');
+  }
+</script>
+
+
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <p>© 2025 <strong>Mi Cuy – Sabor Andino</strong>. Todos los derechos reservados.</p>
+
+    <div class="redes-sociales">
+      <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+        <img src="iconos/Facebook.png" alt="Facebook">
+      </a>
+      <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+        <img src="iconos/instagram.png" alt="Instagram">
+      </a>
+      <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+        <img src="iconos/youtube.png" alt="YouTube">
+      </a>
+      <a href="https://wa.me/51900000000" target="_blank" aria-label="WhatsApp">
+        <img src="iconos/whatsapp.png" alt="WhatsApp">
+      </a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+/* =========================
+   Estilos Producto
+   ========================= */
+
+body.producto-page {
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Título principal */
+.intro-producto {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #e6f9f0, #d0f5e0);
+}
+
+.intro-producto h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #27ae60; /* verde galería */
+}
+
+.intro-producto h2 {
+  color: #2e7d32; /* verde oscuro */
+  margin-top: 10px;
+}
+
+/* Grid de razas */
+.razas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Tarjeta de raza */
+.raza-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  padding: 15px;
+}
+
+.raza-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 15px;
+}
+
+
+.raza-card h3 {
+  margin-top: 12px;
+  color: #27ae60;
+}
+
+.raza-card button {
+  background: #86b17b;
+  border: none;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.raza-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Hover tarjeta */
+.raza-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Estadísticas (si aplica) */
+.estadisticas-producto {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  text-align: center;
+  background: #e9f8ef;
+  padding: 30px 20px;
+  margin: 40px 0;
+}
+
+.estadisticas-producto div {
+  flex: 1 1 150px;
+  margin: 10px;
+  font-size: 1.2rem;
+  color: #27ae60;
+}
+
+.estadisticas-producto div strong {
+  font-size: 2rem;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .razas-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+
+
+
+
+/* --- Botones debajo de cada cuy --- */
+.botones-acciones {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-info, .btn-comprar {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.btn-info:hover { background: #43a047; }
+.btn-comprar:hover { background: #66bb6a; }
+
+/* --- Secciones desplegables --- */
+.info-detalle, .compra-detalle {
+  display: none;
+  margin-top: 15px;
+  text-align: left;
+  background: #f1f8e9;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.info-detalle.visible, .compra-detalle.visible {
+  display: block;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.iconos-pago {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.icono-pago-todo {
+  width: 150px; /* ajusta el tamaño según tu imagen */
+  height: auto;
+  opacity: 0.95;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.icono-pago-todo:hover {
+  transform: scale(1.05);
+  opacity: 1;
+}
